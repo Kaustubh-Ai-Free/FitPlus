@@ -1,0 +1,6 @@
+{
+  "name": "FitPlus",
+  "description": "An AI-powered fitness web application featuring workout tracking, personalized fitness/nutrition planning using Gemini, and food image macro estimation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

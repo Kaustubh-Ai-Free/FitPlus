@@ -1,0 +1,58 @@
+{
+  "collections": {
+    "users": {
+      "description": "Stores user profile information.",
+      "fields": {
+        "email": "string",
+        "displayName": "string",
+        "photoURL": "string",
+        "lastLogin": "timestamp"
+      }
+    },
+    "workouts": {
+      "description": "User workout logs",
+      "fields": {
+        "userId": "string",
+        "name": "string",
+        "volume": "number",
+        "duration": "string",
+        "date": "timestamp",
+        "exercises": "array"
+      }
+    },
+    "nutrition_logs": {
+      "description": "User nutrition logs",
+      "fields": {
+        "userId": "string",
+        "items": "array",
+        "cal": "number",
+        "protein": "number",
+        "time": "string",
+        "date": "timestamp"
+      }
+    },
+    "body_metrics": {
+      "description": "User body metrics",
+      "fields": {
+        "userId": "string",
+        "date": "timestamp",
+        "weight": "number",
+        "bodyFat": "number",
+        "measurements": "object"
+      }
+    },
+    "ai_coach_stats": {
+      "description": "User profile for AI Coach",
+      "fields": {
+        "userId": "string",
+        "age": "number",
+        "gender": "string",
+        "weight": "number",
+        "height": "number",
+        "bodyFat": "number",
+        "goal": "string",
+        "experience": "string"
+      }
+    }
+  }
+}
